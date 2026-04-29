@@ -1,0 +1,11 @@
+services:
+  recommender-api:
+    build: .
+    container_name: ecommerce-recommender-api
+    ports:
+      - "8000:8000"
+    environment:
+      MODEL_PATH: /app/artifacts/ecommerce_recommender.joblib
+    volumes:
+      - ./artifacts:/app/artifacts:ro
+    restart: unless-stopped

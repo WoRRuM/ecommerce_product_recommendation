@@ -1,0 +1,133 @@
+{
+  "final_model": {
+    "model": "final_blended_lgbm_slow_regularized",
+    "candidate_AUC": 0.8056163543423317,
+    "candidate_AP": 0.026886776682805317,
+    "MAP@10_all": 0.020528616643763417,
+    "Recall@10_all": 0.03468389195367291,
+    "Precision@10_all": 0.00505140813589629,
+    "HitRate@10_all": 0.04604380867232901,
+    "MAP@10_known": 0.11142335043376708,
+    "Recall@10_known": 0.16122496122496122,
+    "Precision@10_known": 0.024831081081081084,
+    "HitRate@10_known": 0.21452702702702703
+  },
+  "all_models": [
+    {
+      "model": "popularity",
+      "MAP@10_all": 0.007077494187462896,
+      "Recall@10_all": 0.014946674573735578,
+      "HitRate@10_all": 0.021457308895842648,
+      "MAP@10_known": 0.00976740132990133,
+      "Recall@10_known": 0.012062274471853734,
+      "HitRate@10_known": 0.028716216216216218
+    },
+    {
+      "model": "heuristic_rules",
+      "MAP@10_all": 0.01949451475071725,
+      "Recall@10_all": 0.03362406480421679,
+      "HitRate@10_all": 0.04447921323200715,
+      "MAP@10_known": 0.10360819524882026,
+      "Recall@10_known": 0.15321538915288918,
+      "HitRate@10_known": 0.20270270270270271
+    },
+    {
+      "model": "logistic_regression",
+      "MAP@10_all": 0.0009971901143112588,
+      "Recall@10_all": 0.0029889596768051317,
+      "HitRate@10_all": 0.005364327223960662,
+      "MAP@10_known": 0.006113524238524239,
+      "Recall@10_known": 0.014128838278197343,
+      "HitRate@10_known": 0.028716216216216218
+    },
+    {
+      "model": "lgbm_candidate_ranker",
+      "MAP@10_all": 0.019879627855711898,
+      "Recall@10_all": 0.032802544490208856,
+      "HitRate@10_all": 0.04604380867232901,
+      "MAP@10_known": 0.1044995441870442,
+      "Recall@10_known": 0.15647120349703894,
+      "HitRate@10_known": 0.2179054054054054
+    },
+    {
+      "model": "final_blended_lgbm",
+      "MAP@10_all": 0.020528616643763417,
+      "Recall@10_all": 0.03468389195367291,
+      "HitRate@10_all": 0.04604380867232901,
+      "MAP@10_known": 0.11142335043376708,
+      "Recall@10_known": 0.16122496122496122,
+      "HitRate@10_known": 0.21452702702702703
+    }
+  ],
+  "hyperparameter_search": [
+    {
+      "model": "lgbm_slow_regularized",
+      "fit_sec": 14.140535116195679,
+      "candidate_auc": 0.8056163543423317,
+      "candidate_ap": 0.026886776682805317,
+      "map10_all": 0.020427602869489324,
+      "recall10_all": 0.03297721336179323,
+      "hit10_all": 0.0464908359409924,
+      "map10_known": 0.10871436168311169,
+      "recall10_known": 0.15948044088127633,
+      "hit10_known": 0.22297297297297297
+    },
+    {
+      "model": "lgbm_leaf63",
+      "fit_sec": 9.366698265075684,
+      "candidate_auc": 0.8124500361456439,
+      "candidate_ap": 0.0254843891242855,
+      "map10_all": 0.02056665436750372,
+      "recall10_all": 0.03516617320816862,
+      "hit10_all": 0.05006705409029951,
+      "map10_known": 0.10557932932932933,
+      "recall10_known": 0.1584947707389797,
+      "hit10_known": 0.21621621621621623
+    },
+    {
+      "model": "lgbm_medium",
+      "fit_sec": 9.12113642692566,
+      "candidate_auc": 0.8180878722552964,
+      "candidate_ap": 0.02482704336031572,
+      "map10_all": 0.019879627855711898,
+      "recall10_all": 0.032802544490208856,
+      "hit10_all": 0.04604380867232901,
+      "map10_known": 0.1044995441870442,
+      "recall10_known": 0.15647120349703894,
+      "hit10_known": 0.2179054054054054
+    },
+    {
+      "model": "lgbm_small_regularized",
+      "fit_sec": 6.604307651519775,
+      "candidate_auc": 0.8052435486673728,
+      "candidate_ap": 0.021653553726023008,
+      "map10_all": 0.01721211089114531,
+      "recall10_all": 0.031594138085110454,
+      "hit10_all": 0.04380867232901207,
+      "map10_known": 0.10079780673530672,
+      "recall10_known": 0.15736127626211172,
+      "hit10_known": 0.21621621621621623
+    }
+  ],
+  "validation": {
+    "candidate_rows": 558190,
+    "positive_candidate_rows": 580,
+    "truth_users_all": 4474,
+    "truth_users_known": 592,
+    "truth_items_all": 7271,
+    "truth_items_known": 1622
+  },
+  "data": {
+    "n_events": 2756101,
+    "n_users": 1407580,
+    "n_items": 235061,
+    "n_item_categories": 1180,
+    "period_min": "2015-05-03 03:00:04.384000",
+    "period_max": "2015-09-18 02:59:47.788000",
+    "event_counts": {
+      "view": 2664312,
+      "addtocart": 69332,
+      "transaction": 22457
+    }
+  }
+}

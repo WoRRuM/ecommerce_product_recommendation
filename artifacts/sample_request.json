@@ -1,0 +1,16 @@
+{
+  "visitorid": 123,
+  "history": [
+    {
+      "itemid": 355908,
+      "event": "view",
+      "timestamp": 1433221332117
+    },
+    {
+      "itemid": 248676,
+      "event": "view",
+      "timestamp": 1433224214164
+    }
+  ],
+  "top_k": 10
+}
